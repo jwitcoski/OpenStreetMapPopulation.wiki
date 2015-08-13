@@ -13,12 +13,12 @@ Steps to complete project
 
 Overpass Query for the different types of buildings
 
-Buildings
+Buildings that are not other categories listed:
 
 `(`
-  `// query part for: “building”`
-  `way["building"]({{bbox}});`
-  `relation["building"]({{bbox}});`
+  `// query part for: “Building”`
+  `way["building"]["building"!="house"]["building"!="residential"]["building"!="apartments"]["building"!="commercial"]["building"!="industrial"]({{bbox}});`
+  `relation["building"]["building"!="house"]["building"!="residential"]["building"!="apartments"]["building"!="commercial"]["building"!="industrial"]({{bbox}});`
 `);`
 
 Houses

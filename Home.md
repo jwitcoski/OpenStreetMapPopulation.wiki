@@ -11,9 +11,10 @@ Steps to complete project
 ## 2. Count the Number of Buildings in OpenStreetMap
 [TurfJS Count API](http://turfjs.org/static/docs/module-turf_count.html)
 
-Overpass Query 
+Overpass Query for the different types of buildings
 
 Buildings
+
 `(`
   `// query part for: “building”`
   `way["building"]({{bbox}});`
@@ -21,6 +22,7 @@ Buildings
 `);`
 
 Houses
+
 `(`
   `// query part for: “House”`
   `node["building"="house"]({{bbox}});`
@@ -29,6 +31,7 @@ Houses
 `);`
 
 Residential
+
 `(`
   `// query part for: “building=residential”`
   `node["building"="residential"]({{bbox}});`
@@ -37,6 +40,7 @@ Residential
 `);`
 
 Apartments
+
 `(`
   `// query part for: “building=apartments”`
   `node["building"="apartments"]({{bbox}});`
@@ -44,7 +48,8 @@ Apartments
   `relation["building"="apartments"]({{bbox}});`
 `);`
 
-Commerical
+Commercial
+
 `(`
   `// query part for: “building=commercial”`
   `node["building"="commercial"]({{bbox}});`
@@ -53,6 +58,7 @@ Commerical
 `);`
 
 Industrial
+
 `(`
   `// query part for: “building=industrial”`
   `node["building"="industrial"]({{bbox}});`
@@ -60,7 +66,22 @@ Industrial
   `relation["building"="industrial"]({{bbox}});`
 `);`
 
+OverPass Query to only count
 
+[Count of Elements](http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL#Counting_of_elements)
+
+`out count;`
+
+Creates a JSON file with 
+`{
+  "count": {
+    "total": 7402,
+    "nodes": 6214,
+    "ways": 1187,
+    "relations": 1,
+    "areas": 0
+  }
+}`
 
 ## 3. Housing Unit Method Summary Equation
 
@@ -80,3 +101,4 @@ Residents of group housing include individuals residing in institutional housing
 
 ## 4. Display on Map
 [Project Page](http://jwitcoski.github.io/OpenStreetMapPopulation/)
+***

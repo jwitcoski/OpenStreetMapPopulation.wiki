@@ -14,51 +14,51 @@ Steps to complete project
 Overpass Query 
 
 Buildings
-(
-  // query part for: “building”
-  way["building"]({{bbox}});
-  relation["building"]({{bbox}});
-);
+`(`
+  `// query part for: “building”`
+  `way["building"]({{bbox}});`
+  `relation["building"]({{bbox}});`
+`);`
 
 Houses
-(
-  // query part for: “House”
-  node["building"="house"]({{bbox}});
-  way["building"="house"]({{bbox}});
-  relation["building"="house"]({{bbox}});
-);
+`(`
+  `// query part for: “House”`
+  `node["building"="house"]({{bbox}});`
+  `way["building"="house"]({{bbox}});`
+  `relation["building"="house"]({{bbox}});`
+`);`
 
 Residential
-(
-  // query part for: “building=residential”
-  node["building"="residential"]({{bbox}});
-  way["building"="residential"]({{bbox}});
-  relation["building"="residential"]({{bbox}});
-);
+`(`
+  `// query part for: “building=residential”`
+  `node["building"="residential"]({{bbox}});`
+  `way["building"="residential"]({{bbox}});`
+  `relation["building"="residential"]({{bbox}});`
+`);`
 
 Apartments
-(
-  // query part for: “building=apartments”
-  node["building"="apartments"]({{bbox}});
-  way["building"="apartments"]({{bbox}});
-  relation["building"="apartments"]({{bbox}});
-);
+`(`
+  `// query part for: “building=apartments”`
+  `node["building"="apartments"]({{bbox}});`
+  `way["building"="apartments"]({{bbox}});`
+  `relation["building"="apartments"]({{bbox}});`
+`);`
 
 Commerical
-(
-  // query part for: “building=commercial”
-  node["building"="commercial"]({{bbox}});
-  way["building"="commercial"]({{bbox}});
-  relation["building"="commercial"]({{bbox}});
-);
+`(`
+  `// query part for: “building=commercial”`
+  `node["building"="commercial"]({{bbox}});`
+  `way["building"="commercial"]({{bbox}});`
+  `relation["building"="commercial"]({{bbox}});`
+`);`
 
 Industrial
-(
-  // query part for: “building=industrial”
-  node["building"="industrial"]({{bbox}});
-  way["building"="industrial"]({{bbox}});
-  relation["building"="industrial"]({{bbox}});
-);
+`(`
+  `// query part for: “building=industrial”`
+  `node["building"="industrial"]({{bbox}});`
+  `way["building"="industrial"]({{bbox}});`
+  `relation["building"="industrial"]({{bbox}});`
+`);`
 
 
 

@@ -8,6 +8,9 @@ Steps to complete project
 
 [Mapbox tutorial](https://www.mapbox.com/mapbox.js/example/v1.0.0/)
 
+Get the Bounds of the map
+`getBounds() `
+
 ## 2. Count the Number of Buildings in OpenStreetMap
 [TurfJS Count API](http://turfjs.org/static/docs/module-turf_count.html)
 

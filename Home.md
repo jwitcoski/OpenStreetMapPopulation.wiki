@@ -85,6 +85,16 @@ Creates a JSON file with
     "areas": 0
   }
 }`
+## 2a. Load data from json into the html
+[jquery load json file](http://www.electrictoolbox.com/jquery-load-json-data/)
+
+The easiest way to load some JSON data in jQuery is with the $.getJSON() function and using the callback to do something with the data. If the URL to get the JSON data is at /json/somedata.json then it can be retrieved and something done with it like so:
+1
+	$.getJSON('/json/somedata.json', function(data) {
+2
+	    // do something with the data here
+3
+	});
 
 ## 3. Housing Unit Method Summary Equation
 
